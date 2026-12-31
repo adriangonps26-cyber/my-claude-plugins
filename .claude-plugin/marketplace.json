@@ -1,0 +1,26 @@
+{
+  "name": "video-pipeline-suite",
+  "owner": { "name": "VideoPipeline" },
+  "plugins": [
+    { "name": "flow-mcp", "source": "./plugins/flow-mcp", "description": "Google Flow AI video generation via Chrome CDP" },
+    { "name": "omniroute-cheaper-inference", "source": "./plugins/omniroute-cheaper-inference", "description": "Cost-optimized cloud LLM and vision API routing" },
+    { "name": "comfyui", "source": "./plugins/comfyui", "description": "Node-based image and video workflow JSON authoring" },
+    { "name": "ace-music-v1-flash", "source": "./plugins/ace-music-v1-flash", "description": "AI background music and audio stem generation" },
+    { "name": "teardown", "source": "./plugins/teardown", "description": "Reference video deconstruction and pacing analysis" },
+    { "name": "video-shotcraft-dsh", "source": "./plugins/video-shotcraft-dsh", "description": "Structured shotlist and storyboard planning" },
+    { "name": "claude-video-vision", "source": "./plugins/claude-video-vision", "description": "Multimodal quality assurance on sparse keyframes" },
+    { "name": "rgbmocap", "source": "./plugins/rgbmocap", "description": "2D and 3D human pose extraction from RGB video" },
+    { "name": "pascal-editor", "source": "./plugins/pascal-editor", "description": "3D architectural floor plans and spatial scenes" },
+    { "name": "humanoit", "source": "./plugins/humanoit", "description": "Humanoid character rigging and scene exports" },
+    { "name": "blender-anything", "source": "./plugins/blender-anything", "description": "Headless 3D scene modeling and EEVEE rendering" },
+    { "name": "motion-skills", "source": "./plugins/motion-skills", "description": "Kinetic typography and motion graphic overlays" },
+    { "name": "quickdraw", "source": "./plugins/quickdraw", "description": "Lightweight canvas and SVG stroke drawings" },
+    { "name": "stickman-video-director", "source": "./plugins/stickman-video-director", "description": "Stickman explainer animations and character scenes" },
+    { "name": "graphite", "source": "./plugins/graphite", "description": "2D vector and node-based procedural graphics" },
+    { "name": "openscreen", "source": "./plugins/openscreen", "description": "Screen capture and tutorial recording" },
+    { "name": "herk-edit-kit", "source": "./plugins/herk-edit-kit", "description": "Timeline trimming and editing presets" },
+    { "name": "pyscenedetect", "source": "./plugins/pyscenedetect", "description": "Automated scene cut detection" },
+    { "name": "ffmpeg", "source": "./plugins/ffmpeg", "description": "Memory-safe CLI stream-copying, audio mixing, and muxing" },
+    { "name": "impeccable", "source": "./plugins/impeccable", "description": "Static visual layout, typography, and safe-zone audit" }
+  ]
+}
